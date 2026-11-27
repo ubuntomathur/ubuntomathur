@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 520" width="1280" height="520" role="img" aria-label="Vikas Mathur — Cloud-Native Architect">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#040918"/>
+      <stop offset="0.55" stop-color="#071631"/>
+      <stop offset="1" stop-color="#0a2547"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2ee6a8"/>
+      <stop offset="1" stop-color="#35c8e8"/>
+    </linearGradient>
+    <pattern id="hex" width="72" height="62" patternUnits="userSpaceOnUse">
+      <polygon points="18,1 54,1 71,31 54,61 18,61 1,31" fill="none" stroke="#1d4e6b" stroke-width="1" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2ee6a8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2ee6a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="520" fill="url(#bg)"/>
+  <rect width="1280" height="520" fill="url(#hex)" opacity="0.5"/>
+  <circle cx="1060" cy="215" r="215" fill="url(#glow)"/>
+
+  <!-- network nodes, right side -->
+  <g stroke="#2ee6a8" stroke-width="1.6" opacity="0.85">
+    <line x1="905" y1="140" x2="1010" y2="95"/>
+    <line x1="1010" y1="95" x2="1120" y2="150"/>
+    <line x1="905" y1="140" x2="985" y2="230"/>
+    <line x1="1120" y1="150" x2="1085" y2="255"/>
+    <line x1="985" y1="230" x2="1085" y2="255"/>
+    <line x1="985" y1="230" x2="950" y2="330"/>
+    <line x1="1085" y1="255" x2="1180" y2="330"/>
+    <line x1="950" y1="330" x2="1080" y2="385"/>
+    <line x1="1180" y1="330" x2="1080" y2="385"/>
+  </g>
+  <g fill="#2ee6a8">
+    <circle cx="905" cy="140" r="5"/>
+    <circle cx="1010" cy="95" r="6"/>
+    <circle cx="1120" cy="150" r="5"/>
+    <circle cx="985" cy="230" r="6"/>
+    <circle cx="1085" cy="255" r="5"/>
+    <circle cx="950" cy="330" r="5"/>
+    <circle cx="1180" cy="330" r="6"/>
+    <circle cx="1080" cy="385" r="5"/>
+  </g>
+
+  <!-- cloud outline -->
+  <g transform="translate(955,150)" fill="none" stroke="#35e0c0" stroke-width="3.5">
+    <path d="M45 118 a34 34 0 1 1 6-66 a46 46 0 0 1 88-14 a38 38 0 0 1 30 80 z"/>
+  </g>
+  <g fill="#35e0c0">
+    <circle cx="1010" cy="205" r="4"/>
+    <circle cx="1062" cy="182" r="4"/>
+    <circle cx="1108" cy="222" r="4"/>
+  </g>
+
+  <!-- text -->
+  <text x="64" y="212" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="94" font-weight="700" fill="url(#name)">Vikas Mathur</text>
+  <text x="66" y="292" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="35" fill="#dbe7f5">Cloud-Native Architect | GCP | GitOps |</text>
+  <text x="66" y="342" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="35" fill="#dbe7f5">OpenShift | Kubernetes | Telco Cloud</text>
+
+  <!-- tags -->
+  <g font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" fill="#2ee6a8">
+    <g>
+      <rect x="66" y="408" width="112" height="42" rx="21" fill="none" stroke="#2ee6a8" stroke-width="1.6"/>
+      <text x="94" y="437">GCP</text>
+    </g>
+    <g>
+      <rect x="198" y="408" width="140" height="42" rx="21" fill="none" stroke="#2ee6a8" stroke-width="1.6"/>
+      <text x="226" y="437">GitOps</text>
+    </g>
+    <g>
+      <rect x="358" y="408" width="228" height="42" rx="21" fill="none" stroke="#2ee6a8" stroke-width="1.6"/>
+      <text x="386" y="437">K8s / OpenShift</text>
+    </g>
+  </g>
+</svg>

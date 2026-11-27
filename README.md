@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.svg" alt="Vikas Mathur — Cloud-Native Architect | GCP | GitOps | OpenShift | Kubernetes | Telco Cloud" width="100%"/></p>
+
 <h1 align="center">Hi 👋, I'm Vikas Mathur</h1>
 <h3 align="center">Cloud-Native Architect | GCP | GitOps | OpenShift | Kubernetes | Telco Cloud</h3>
 
